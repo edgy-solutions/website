@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenDDIL: edge software for DDIL networks | Edgy Solutions</title>
+<meta name="description" content="Open-source edge computing framework for denied, degraded, intermittent and limited (DDIL) networks. Devices work offline and catch up when the link returns.">
+<link rel="canonical" href="https://edgy-solutions.com/openddil.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Edgy Solutions">
+<meta property="og:url" content="https://edgy-solutions.com/openddil.html">
+<meta property="og:title" content="OpenDDIL: edge software for DDIL networks | Edgy Solutions">
+<meta property="og:description" content="Open-source edge computing framework for denied, degraded, intermittent and limited (DDIL) networks. Devices work offline and catch up when the link returns.">
+<meta property="og:image" content="https://edgy-solutions.com/assets/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Edgy Solutions. Live on the edge. A wireframe vehicle with its live readings.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/images/bolt.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=JetBrains+Mono:wght@400..800&amp;display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/scenes.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Work","item":"https://edgy-solutions.com/portfolio.html"},{"@type":"ListItem","position":2,"name":"OpenDDIL","item":"https://edgy-solutions.com/openddil.html"}]},{"@type":"SoftwareSourceCode","name":"OpenDDIL","description":"Open-source edge computing framework for denied, degraded, intermittent and limited (DDIL) networks. Devices work offline and catch up when the link returns.","url":"https://edgy-solutions.com/openddil.html","codeRepository":"https://github.com/edgy-solutions/openddil-stack","programmingLanguage":["Python","C#"],"author":{"@type":"Organization","@id":"https://edgy-solutions.com/#organization","name":"Edgy Solutions","url":"https://edgy-solutions.com/"},"license":"https://opensource.org/license/mit"}]}</script>
+</head>
+<body>
+<div class="cyan">
+<header class="wrap nav"><a class="brand" href="index.html"><svg aria-hidden="true" width="28" height="32" viewBox="0 0 28 32" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M17 2 3 18h9l-2 12 15-17h-10z"/></svg>Edgy Solutions</a><nav class="nav-links" aria-label="Main"><a class="nav-link here" href="portfolio.html" aria-current="true">Work</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="contact.html">Contact</a></nav></header>
+<div class="wrap hero"><div class="stack">
+<h1 class="title">OpenDDIL</h1>
+<p class="lede">An open-source edge computing framework for places where the network is denied, degraded, intermittent or limited (DDIL).</p>
+<div class="row"><a class="solid" href="https://github.com/edgy-solutions/openddil-stack">Source on GitHub</a><a class="link" href="contact.html">Talk to us</a></div>
+</div></div>
+</div>
+<main>
+
+<section class="bay bay-od" id="on-the-vehicle"><div class="bay-in">
+<div class="bay-head">
+<h2 class="h2">Maintenance that starts on the vehicle</h2>
+<p class="bay-say">Wear and overheating are worked out on board, link or no link. Overheat the engine and watch.</p>
+</div>
+<div data-scene="vehicle"><p>A wireframe vehicle with live engine, track and fuel readings, alerts and a repair task.</p></div>
+</div></section>
+
+<section class="bay bay-tr" id="cut-a-link"><div class="bay-in">
+<div class="bay-head">
+<h2 class="h2">Cut a link and the work goes on</h2>
+<p class="bay-say">Break the line anywhere. Events wait their turn, then arrive in order.</p>
+</div>
+<div data-scene="tiers"><p>Events travel from three devices through a regional hub to headquarters, and wait when a link is cut.</p></div>
+</div></section>
+
+<section class="bay bay-od" id="shared-map"><div class="bay-in">
+<div class="bay-head">
+<h2 class="h2">One map, two nations, separate records</h2>
+<p class="bay-say">Switch readers. Records you may not see never arrive.</p>
+</div>
+<div data-scene="readers"><p>A map of vehicles from two nations. Each reader sees only what is theirs or shared with them.</p></div>
+</div></section>
+
+<section class="bay bay-more"><div class="bay-in">
+<h2 class="h2">How it works</h2>
+<div class="dives">
+<details class="dive"><summary>What DDIL means</summary><p>Denied, degraded, intermittent and limited: four ways a network lets you down at a remote site. OpenDDIL expects all four, so every device is offline-first.</p></details>
+<details class="dive"><summary>How an event gets home</summary><p>A device writes each event to its own SQLite outbox. A relay passes it to the regional hub, the hub passes it to headquarters, and headquarters applies it exactly once.</p></details>
+<details class="dive"><summary>What you write</summary><p>Use the C# or Python kit on the device. Events are described once in Protobuf, so every system agrees on the format.</p><p><a href="https://github.com/edgy-solutions/openddil-edge-python">Python kit</a><br><a href="https://github.com/edgy-solutions/openddil-edge-dotnet">.NET kit</a><br><a href="https://github.com/edgy-solutions/openddil-contracts">Event formats</a></p></details>
+<details class="dive"><summary>What it runs on</summary><p>Redpanda, Restate, Postgres and ElectricSQL. The headquarters stack starts with Docker Compose. MIT license.</p><p><a href="https://github.com/edgy-solutions/openddil-stack">Headquarters stack</a><br><a href="https://github.com/edgy-solutions/openddil-regional-stack">Regional hub</a><br><a href="https://github.com/edgy-solutions/openddil-demo">Demo</a></p></details>
+</div>
+<p class="fine">The vehicle, the nations and the numbers are invented.</p>
+</div></section>
+
+<section class="bay bay-more"><div class="bay-in">
+<h2 class="h3">More projects</h2>
+<div class="also">
+<a href="invincible-agent.html"><b>Invincible Agent</b><span>AI that checks your clearance before it reads.</span></a>
+<a href="arch-kit.html"><b>arch-kit</b><span>Every architecture view, in one document.</span></a>
+<a href="dag-tools.html"><b>dag-tools</b><span>Data proves itself before anyone uses it.</span></a>
+<a href="portfolio.html"><b>All our work</b><span>Every project, live on one page.</span></a>
+</div>
+</div></section>
+</main>
+<div class="cyan"><div class="wrap pad"><div class="stack">
+<h2 class="h2">Have a site that can't count on its network, or data that can't leave the building?</h2>
+<a class="solid" href="contact.html">Talk to us</a>
+</div></div></div><footer class="dark"><div class="wrap foot small"><span>© 2026 Edgy Solutions</span><span class="row"><a class="link" href="mailto:contact@edgy-solutions.com">contact@edgy-solutions.com</a><a class="link" href="https://github.com/edgy-solutions">GitHub</a></span></div></footer>
+<script src="js/scenes.js"></script>
+<script src="js/scenes-openddil.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

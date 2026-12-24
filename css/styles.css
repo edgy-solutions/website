@@ -68,6 +68,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #0b1014; outline-offs
 .bay-pub { background: linear-gradient(#0f5f97, #083d64); }
 .fine { font-size: 16px; opacity: .8; }
 .center { justify-content: center; }
+.self-start { align-self: flex-start; }
 .go { display: inline-flex; align-items: center; align-self: flex-start; gap: 12px; min-height: 54px; padding: 0 26px; border: 2px solid rgba(59, 185, 239, .75); border-radius: 8px; color: #ffffff; font-size: 18px; font-weight: 700; text-decoration: none; transition: background .2s, color .2s; }
 .go::after { content: ""; width: 9px; height: 9px; border: solid currentColor; border-width: 3px 3px 0 0; transform: rotate(45deg); transition: translate .2s; }
 .go:hover { background: #3bb9ef; color: #0b1014; }
