@@ -1,363 +1,183 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edge Computing Case Studies & Projects | Edgy Solutions</title>
-    <meta name="description"
-        content="Featured projects from Edgy Solutions - Sovereign RAG Architecture and Corporate Cognition Workbench. Real-world edge computing excellence.">
-    <meta name="keywords"
-        content="edge computing, RAG, AI, data sovereignty, corporate training, case studies, portfolio">
-    <link rel="canonical" href="https://www.edgysolutions.com/portfolio.html">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.edgysolutions.com/portfolio.html">
-    <meta property="og:title" content="Edge Computing Case Studies | Edgy Solutions">
-    <meta property="og:description"
-        content="Explore our featured projects in edge computing, AI, and data sovereignty.">
-    <meta property="og:image" content="https://www.edgysolutions.com/assets/images/og-image.jpg">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="assets/images/logo.png">
-    <link rel="apple-touch-icon" href="assets/images/logo.png">
-
-    <!-- External Stylesheets -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="css/styles.css">
-
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work: Edgy Solutions</title>
+<meta name="description" content="Live examples of OpenDDIL, Invincible Agent, Cortex, Training Workbench, Golden Chain, Goat Yard Archive and the tools behind them.">
+<link rel="canonical" href="https://edgy-solutions.com/portfolio.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://edgy-solutions.com/portfolio.html">
+<meta property="og:title" content="Work: Edgy Solutions">
+<meta property="og:description" content="Live examples of OpenDDIL, Invincible Agent, Cortex, Training Workbench, Golden Chain, Goat Yard Archive and the tools behind them.">
+<meta property="og:image" content="https://edgy-solutions.com/assets/images/logo.png">
+<link rel="icon" type="image/svg+xml" href="assets/images/bolt.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=JetBrains+Mono:wght@400..800&amp;display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/scenes.css">
+<link rel="stylesheet" href="css/scenes-cortex.css">
+<link rel="stylesheet" href="css/scenes-tools.css">
+<link rel="stylesheet" href="css/scenes-arch.css">
 </head>
+<body>
+<div class="cyan">
+<header class="wrap nav"><a class="brand" href="index.html"><svg aria-hidden="true" width="28" height="32" viewBox="0 0 28 32" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M17 2 3 18h9l-2 12 15-17h-10z"/></svg>Edgy Solutions</a><nav class="nav-links" aria-label="Main"><a class="nav-link here" href="portfolio.html" aria-current="page">Work</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="contact.html">Contact</a></nav></header>
+<div class="wrap hero"><div class="stack">
+<h1 class="title">What we've been building</h1>
+<p class="lede">Everything here moves. Press it, drag it, cut the link, then open the details you want.</p>
+</div></div>
+</div>
+<nav class="jump" aria-label="Projects"><div class="jump-in"><a class="jump-link" href="#openddil">OpenDDIL</a><a class="jump-link" href="#invincible-agent">Invincible Agent</a><a class="jump-link" href="#training-workbench">Training Workbench</a><a class="jump-link" href="#golden-chain">Golden Chain</a><a class="jump-link" href="#goat-yard-archive">Goat Yard Archive</a><a class="jump-link" href="#arch-kit">arch-kit</a><a class="jump-link" href="#doc-tools">doc-tools</a><a class="jump-link" href="#dag-tools">dag-tools</a><a class="jump-link" href="#pub-tools">pub-tools</a></div></nav>
+<main>
 
-<body class="bg-[#0D0D0D] text-white selection:bg-[#22BFFD] selection:text-black font-sans">
+<section class="bay bay-od" id="openddil"><div class="bay-in">
+<div class="bay-head">
+<h2 class="h2">OpenDDIL</h2>
+<p class="bay-say">Sites lose their connection and carry on.</p>
+</div>
+<div data-tabs><div class="tablist" role="tablist" aria-label="OpenDDIL examples"><button class="tab" type="button" role="tab" id="tab-vehicle" aria-controls="show-vehicle" aria-selected="true">The vehicle</button><button class="tab" type="button" role="tab" id="tab-tiers" aria-controls="show-tiers" aria-selected="false" tabindex="-1">Cut a link</button><button class="tab" type="button" role="tab" id="tab-readers" aria-controls="show-readers" aria-selected="false" tabindex="-1">Who sees what</button></div>
+<div role="tabpanel" id="show-vehicle" aria-labelledby="tab-vehicle"><div data-scene="vehicle"><p>A wireframe vehicle with live engine, track and fuel readings, alerts and a repair task.</p></div><p class="tab-say">Overheat the engine or wear the track. The repair is on its way before anyone calls it in.</p></div>
+<div role="tabpanel" id="show-tiers" aria-labelledby="tab-tiers" hidden><div data-scene="tiers"><p>Events travel from three devices through a regional hub to headquarters, and wait when a link is cut.</p></div><p class="tab-say">Break the line anywhere. Events wait their turn, then arrive in order.</p></div>
+<div role="tabpanel" id="show-readers" aria-labelledby="tab-readers" hidden><div data-scene="readers"><p>A map of vehicles from two nations. Each reader sees only what is theirs or shared with them.</p></div><p class="tab-say">Two nations share one screen. Switch readers and records you may not see never arrive.</p></div></div>
+<div class="dives">
+<details class="dive"><summary>When the link drops</summary><p>Each device writes to its own store first. A regional hub runs on its own and holds events until headquarters is back, and headquarters processes each one exactly once.</p></details>
+<details class="dive"><summary>When a part wears out</summary><p>Condition is worked out on the vehicle, including wear forecasts and thermal runaway. A change raises an alert, and a repair task goes to maintenance with the parts and the reason.</p></details>
+<details class="dive"><summary>When two nations share it</summary><p>Every record names its owner and who may see it, and one service decides. Sending to another system follows the same rule, and a refusal is logged with its reason.</p></details>
+<details class="dive"><summary>What it runs on</summary><p>Devices write from C# or Python. Underneath are Redpanda, Restate and Postgres.</p><p><a href="https://github.com/edgy-solutions/openddil-stack">Framework source</a><br><a href="https://github.com/edgy-solutions/openddil-demo">Demo source</a></p></details>
+</div>
+<p class="fine">The vehicle, the nations and the numbers are invented.</p>
+</div></section>
 
-    <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 py-3">
-        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
-            <a href="index.html" class="flex items-center gap-2 group cursor-pointer">
-                <div
-                    class="w-8 h-8 bg-[#22BFFD] rounded flex items-center justify-center rotate-3 group-hover:rotate-12 transition-transform">
-                    <i data-lucide="zap" class="text-black fill-black w-4 h-4"></i>
-                </div>
-                <span class="text-xl font-bold tracking-tighter text-white">EDGY SOLUTIONS</span>
-            </a>
-            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-400">
-                <a href="portfolio.html" class="text-[#22BFFD]">Portfolio</a>
-                <a href="about.html" class="hover:text-[#22BFFD] transition-colors">About</a>
-                <a href="contact.html"
-                    class="bg-white text-black px-5 py-2 rounded-full font-bold hover:bg-[#22BFFD] transition-all hover:scale-105 active:scale-95">Contact
-                    Us</a>
-            </div>
-        </div>
-    </nav>
+<section class="bay bay-cx" id="invincible-agent"><div class="bay-in" id="cortex">
+<div class="bay-head">
+<h2 class="h2">Invincible Agent and Cortex</h2>
+<p class="bay-say">Specialist agents find the answer. Cortex shows it to you, with its history attached.</p>
+</div>
+<div data-tabs><div class="tablist" role="tablist" aria-label="Invincible Agent and Cortex examples"><button class="tab" type="button" role="tab" id="tab-ask" aria-controls="show-ask" aria-selected="true">Ask a question</button><button class="tab" type="button" role="tab" id="tab-trace" aria-controls="show-trace" aria-selected="false" tabindex="-1">Trace the answer</button><button class="tab" type="button" role="tab" id="tab-gate" aria-controls="show-gate" aria-selected="false" tabindex="-1">Check access</button></div>
+<div role="tabpanel" id="show-ask" aria-labelledby="tab-ask"><div data-scene="ask"><p>A question passes through five steps and becomes a chart, a grid or a task.</p></div><p class="tab-say">The answer decides the picture. Open the decision map to see how the question was read.</p></div>
+<div role="tabpanel" id="show-trace" aria-labelledby="tab-trace" hidden><div data-scene="trace"><p>One question traced through the agents and sources to the answer.</p></div><p class="tab-say">Every answer is saved with the question, the agents, the sources and who was allowed to see them.</p></div>
+<div role="tabpanel" id="show-gate" aria-labelledby="tab-gate" hidden><div data-scene="gate"><p>Documents reach an access gate, and only the permitted ones go on to the model.</p></div><p class="tab-say">Documents you aren't cleared for are stopped before the model reads anything.</p></div></div>
+<div class="dives">
+<details class="dive"><summary>Access comes first</summary><p>Each source needs its own grant. There are no standing passwords: access is issued for one request, and only for the rows and columns that person may see.</p></details>
+<details class="dive"><summary>The right agent for the question</summary><p>A question is matched to an ontology, then sent to the agent that can answer it. If it could mean several things, Cortex asks which one you meant.</p></details>
+<details class="dive"><summary>People stay in charge</summary><p>Decisions wait as tasks to accept, reject or send back. Pipelines start supervised. A person grants more freedom, and it lapses when the pipeline changes.</p></details>
+<details class="dive" id="mesh-sdk"><summary>Add your own agent</summary><p>iagent-mesh is the Python kit. Every read carries the identity of the person asking, and “nothing found” is never confused with “failed”.</p><p><a href="https://pypi.org/project/iagent-mesh/">iagent-mesh on PyPI</a><br><a href="https://github.com/edgy-solutions/iagent-mesh-sdk">Kit source</a><br><a href="https://github.com/edgy-solutions/invincible-agent">Invincible Agent source</a><br><a href="https://github.com/edgy-solutions/cortex-ui">Cortex source</a></p></details>
+</div>
+<p class="fine">Sample program data.</p>
+</div></section>
 
-    <!-- Hero Section -->
-    <main>
-        <section class="relative pt-32 pb-20 overflow-hidden">
-            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full -z-10 overflow-hidden">
-                <div
-                    class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-[#22BFFD]/10 blur-[120px] rounded-full animate-pulse">
-                </div>
-                <div
-                    class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-[#22BFFD]/5 blur-[120px] rounded-full">
-                </div>
-            </div>
+<section class="bay bay-wb" id="training-workbench"><div class="bay-in">
+<div class="bay-head">
+<h2 class="h2">Training Workbench</h2>
+<p class="bay-say">Drag the slider. Two courses that overlap become one.</p>
+</div>
+<div data-scene="workbench"><p>Slides from two courses move into one outline.</p></div>
+<div class="row center"><a class="solid" href="workbench.html">Try the Workbench</a></div>
+<div class="dives">
+<details class="dive"><summary>How it finds overlap</summary><p>It knows “E-Stop” and “Emergency Stop” are the same thing, so matching topics meet even when the wording differs.</p></details>
+<details class="dive"><summary>Who decides</summary><p>AI organizes and drafts, and each draft shows the slides it came from. The instructor makes the decisions.</p></details>
+<details class="dive"><summary>From slides back to slides</summary><p>Read the decks, outline, review, combine, edit, then export to PowerPoint.</p><p><a href="https://github.com/edgy-solutions/training-consolidation-workbench">Workbench source</a></p></details>
+</div>
+</div></section>
 
-            <div class="max-w-7xl mx-auto px-6 text-center">
-                <div
-                    class="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-1.5 rounded-full text-xs font-semibold text-[#22BFFD] mb-8">
-                    <i data-lucide="briefcase" class="w-3 h-3"></i>
-                    <span>Featured Projects</span>
-                </div>
+<section class="bay bay-gc" id="golden-chain"><div class="bay-in">
+<div class="bay-head">
+<h2 class="h2">Golden Chain</h2>
+<p class="bay-say">Same verse, opposite conclusions. Pick one and see who cites it.</p>
+</div>
+<div data-scene="golden"><p>Verses, the writers who cite them, and what each one concludes.</p></div>
+<div class="dives">
+<details class="dive"><summary>What it covers</summary><p>Westminster, London Baptist, Augsburg, Belgic, Heidelberg and the Book of Concord, with writers such as John Gill and Nehemiah Coxe. It starts with baptism and the covenants.</p></details>
+<details class="dive"><summary>What a position records</summary><p>The section that states it, the passages it cites, and how it stands to every other position. A reasoner works out what follows.</p></details>
+<details class="dive"><summary>Who signs off</summary><p>A position stays “proposed” until a person signs it. Several of the ones shown here are still waiting. The code isn't public yet.</p></details>
+</div>
+</div></section>
 
-                <h1 class="text-5xl md:text-7xl font-black tracking-tight text-white mb-6 leading-[0.9]">
-                    OUR <br />
-                    <span
-                        class="text-transparent bg-clip-text bg-gradient-to-r from-[#22BFFD] to-[#22BFFD]/40 text-glow">PORTFOLIO</span>
-                </h1>
+<section class="bay bay-gy" id="goat-yard-archive"><div class="bay-in">
+<div class="bay-head">
+<h2 class="h2">Goat Yard Archive</h2>
+<p class="bay-say">Ask Dr. John Gill's commentary, and it takes you to the line.</p>
+</div>
+<div data-scene="goatyard"><p>A scanned page of John Gill with the answering lines highlighted.</p></div>
+<div class="row center"><a class="solid" href="https://goatyardarchive.org">Ask the archive</a></div>
+<div class="dives">
+<details class="dive"><summary>From scan to verse</summary><p>The printed volumes are scanned, read, corrected and lined up verse by verse, keeping the Hebrew and Greek.</p></details>
+<details class="dive"><summary>How answers are checked</summary><p>Each answer cites exact sentences. It's marked verified only when every source it cites was among those found.</p></details>
+<details class="dive"><summary>Whose voice you hear</summary><p>A contemporary of Gill's, speaking as the 18th century did.</p><p><a href="https://github.com/edgy-solutions/goat-yard-archive">Archive source</a></p></details>
+</div>
+<p class="fine">Example questions. The highlighted words are Gill's own.</p>
+</div></section>
 
-                <p class="max-w-2xl mx-auto text-gray-400 text-lg md:text-xl mb-10 leading-relaxed">
-                    Real-world implementations of edge computing excellence. Solving complex challenges with data
-                    sovereignty and minimal energy footprints.
-                </p>
-            </div>
-        </section>
+<section class="bay bay-ak" id="arch-kit"><div class="bay-in">
+<div class="bay-head">
+<h2 class="h2">arch-kit</h2>
+<p class="bay-say">Every architecture view of a system, in one document that opens in any browser.</p>
+</div>
+<div data-scene="archkit"><p>Eighteen architecture views gather into one document, then rearrange as the standard changes.</p></div>
+<div class="dives">
+<details class="dive"><summary>One set of views, three standards</summary><p>Each view is written once. The same file shows it under its UAF, DoDAF or NAF name, and says so when a standard has no place for it.</p></details>
+<details class="dive"><summary>Where the views come from</summary><p>Views in Markdown, a SysML v2 model and the project's decision records. The kit checks them against each other, and a mismatch stops the build.</p></details>
+<details class="dive"><summary>What it won't claim</summary><p>Every view lists its sources and says what was built, measured or only declared. If a private name slips in, no file is written.</p><p><a href="https://github.com/edgy-solutions/arch-kit">arch-kit source</a></p></details>
+</div>
+</div></section>
 
-        <!-- Featured Projects Section -->
-        <section class="py-24 bg-black">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="space-y-16">
+<section class="bay bay-doc" id="doc-tools"><div class="bay-in">
+<div class="bay-head">
+<h2 class="h2">doc-tools</h2>
+<p class="bay-say">It reads a manual the way a technician does, and remembers how the parts connect.</p>
+</div>
+<div data-scene="doctools"><p>A work instruction becomes linked steps, tools and values.</p></div>
+<div class="dives">
+<details class="dive"><summary>What it reads</summary><p>PDFs, slides and Word files, along with message schemas and old database notes.</p></details>
+<details class="dive"><summary>One shared map</summary><p>Four manual standards (S1000D, DITA, IADS and MIL-STD-40051) meet in one ontology.</p></details>
+<details class="dive"><summary>When it isn't sure</summary><p>Strong matches are tagged automatically. The rest wait for a person, and each domain's data stays separate.</p><p><a href="https://github.com/edgy-solutions/doc-tools">doc-tools source</a></p></details>
+</div>
+</div></section>
 
-                    <!-- Project 1: Sovereign RAG Architecture -->
-                    <div class="relative group">
-                        <div
-                            class="absolute -inset-1 bg-gradient-to-r from-[#22BFFD] to-transparent rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-1000">
-                        </div>
-                        <div class="relative bg-[#0D0D0D] border border-white/10 rounded-2xl overflow-hidden">
-                            <div class="p-10 md:p-12">
-                                <!-- Project Header -->
-                                <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-6 mb-8">
-                                    <div class="flex-1">
-                                        <div
-                                            class="inline-block px-3 py-1 bg-[#22BFFD]/10 text-[#22BFFD] text-xs font-bold tracking-widest uppercase rounded mb-4">
-                                            FEATURED PROJECT 1
-                                        </div>
-                                        <h2 class="text-3xl md:text-4xl font-black text-white mb-3 tracking-tight">
-                                            The "Sovereign RAG" Architecture
-                                        </h2>
-                                        <p class="text-gray-500 text-sm flex items-center gap-2">
-                                            <i data-lucide="link" class="w-4 h-4"></i>
-                                            Based on: <a href="http://goatyardarchive.org" target="_blank"
-                                                rel="noopener noreferrer"
-                                                class="text-[#22BFFD] hover:underline">goatyardarchive.org</a>
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="w-16 h-16 bg-[#22BFFD]/10 rounded-xl flex items-center justify-center text-[#22BFFD]">
-                                        <i data-lucide="shield-check" class="w-8 h-8"></i>
-                                    </div>
-                                </div>
+<section class="bay bay-dag" id="dag-tools"><div class="bay-in">
+<div class="bay-head">
+<h2 class="h2">dag-tools</h2>
+<p class="bay-say">Nothing is published until it passes the checks its users agreed to.</p>
+</div>
+<div data-scene="dagtools"><p>Tables pass their checks and are published.</p></div>
+<div class="dives">
+<details class="dive"><summary>Mostly configuration</summary><p>Reusable parts for Dagster. You describe a pipeline in configuration, and mistakes are caught when it loads.</p></details>
+<details class="dive"><summary>Sensitive columns</summary><p>A sensitive label follows its column into every table made from it.</p><p><a href="https://github.com/edgy-solutions/dag-tools">dag-tools source</a></p></details>
+</div>
+</div></section>
 
-                                <!-- Project Details Grid -->
-                                <div class="grid md:grid-cols-3 gap-8 mb-8">
-                                    <!-- The Challenge -->
-                                    <div class="bg-white/[0.02] border border-white/10 rounded-xl p-6">
-                                        <h3
-                                            class="text-[#22BFFD] font-bold text-sm uppercase tracking-wider mb-3 flex items-center gap-2">
-                                            <i data-lucide="alert-circle" class="w-4 h-4"></i>
-                                            The Challenge
-                                        </h3>
-                                        <p class="text-gray-400 text-sm leading-relaxed">
-                                            Users need AI-driven insights on proprietary data without exposing that data
-                                            to
-                                            public model providers or incurring high cloud storage costs.
-                                        </p>
-                                    </div>
+<section class="bay bay-pub" id="pub-tools"><div class="bay-in">
+<div class="bay-head">
+<h2 class="h2">pub-tools</h2>
+<p class="bay-say">The US defense parts catalog, ready to query.</p>
+</div>
+<div data-scene="pubtools"><p>A wall of line-drawn parts, searched by kind.</p></div>
+<div class="dives">
+<details class="dive"><summary>Where it comes from</summary><p>The Defense Logistics Agency's PUB LOG archives, collected on a schedule.</p></details>
+<details class="dive"><summary>How you query it</summary><p>It's converted for fast analysis with DuckDB.</p><p><a href="https://github.com/edgy-solutions/pub-tools">pub-tools source</a></p></details>
+</div>
+</div></section>
 
-                                    <!-- The Solution -->
-                                    <div class="bg-white/[0.02] border border-white/10 rounded-xl p-6">
-                                        <h3
-                                            class="text-[#22BFFD] font-bold text-sm uppercase tracking-wider mb-3 flex items-center gap-2">
-                                            <i data-lucide="lightbulb" class="w-4 h-4"></i>
-                                            The Solution
-                                        </h3>
-                                        <p class="text-gray-400 text-sm leading-relaxed">
-                                            A Hybrid RAG solution running on a low-power ARM Kubernetes cluster.
-                                        </p>
-                                    </div>
-
-                                    <!-- Key Tech -->
-                                    <div class="bg-white/[0.02] border border-white/10 rounded-xl p-6">
-                                        <h3
-                                            class="text-[#22BFFD] font-bold text-sm uppercase tracking-wider mb-3 flex items-center gap-2">
-                                            <i data-lucide="cpu" class="w-4 h-4"></i>
-                                            Key Tech
-                                        </h3>
-                                        <p class="text-gray-400 text-sm leading-relaxed">
-                                            Kubernetes (K3s/MicroK8s), Vector Stores, Hybrid Cloud Auth.
-                                        </p>
-                                    </div>
-                                </div>
-
-                                <!-- The Edgy Win -->
-                                <div
-                                    class="bg-gradient-to-r from-[#22BFFD]/10 to-transparent border-l-4 border-[#22BFFD] p-6 rounded-r-xl">
-                                    <h3 class="text-white font-bold text-lg mb-2 flex items-center gap-2">
-                                        <i data-lucide="zap" class="w-5 h-5 text-[#22BFFD] fill-[#22BFFD]"></i>
-                                        The "Edgy" Win
-                                    </h3>
-                                    <p class="text-gray-300 leading-relaxed">
-                                        High-performance AI grounded in truth, achieved with minimal energy footprint
-                                        and
-                                        total data sovereignty.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Project 2: Corporate Cognition Workbench -->
-                    <div class="relative group">
-                        <div
-                            class="absolute -inset-1 bg-gradient-to-r from-[#22BFFD] to-transparent rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-1000">
-                        </div>
-                        <div class="relative bg-[#0D0D0D] border border-white/10 rounded-2xl overflow-hidden">
-                            <div class="p-10 md:p-12">
-                                <!-- Project Header -->
-                                <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-6 mb-8">
-                                    <div class="flex-1">
-                                        <div
-                                            class="inline-block px-3 py-1 bg-[#22BFFD]/10 text-[#22BFFD] text-xs font-bold tracking-widest uppercase rounded mb-4">
-                                            FEATURED PROJECT 2
-                                        </div>
-                                        <h2 class="text-3xl md:text-4xl font-black text-white mb-3 tracking-tight">
-                                            The Corporate Cognition Workbench
-                                        </h2>
-                                        <p class="text-gray-500 text-sm flex items-center gap-2">
-                                            <i data-lucide="github" class="w-4 h-4"></i>
-                                            Based on: <a
-                                                href="https://github.com/edgy-solutions/training-consolidation-workbench"
-                                                target="_blank" rel="noopener noreferrer"
-                                                class="text-[#22BFFD] hover:underline">training-consolidation-workbench</a>
-                                        </p>
-                                    </div>
-                                    <div
-                                        class="w-16 h-16 bg-[#22BFFD]/10 rounded-xl flex items-center justify-center text-[#22BFFD]">
-                                        <i data-lucide="brain" class="w-8 h-8"></i>
-                                    </div>
-                                </div>
-
-                                <!-- Project Details Grid -->
-                                <div class="grid md:grid-cols-2 gap-8 mb-8">
-                                    <!-- The Challenge -->
-                                    <div class="bg-white/[0.02] border border-white/10 rounded-xl p-6">
-                                        <h3
-                                            class="text-[#22BFFD] font-bold text-sm uppercase tracking-wider mb-3 flex items-center gap-2">
-                                            <i data-lucide="alert-circle" class="w-4 h-4"></i>
-                                            The Challenge
-                                        </h3>
-                                        <p class="text-gray-400 text-sm leading-relaxed">
-                                            Corporate training is fragmented, causing user cognitive overload and data
-                                            leakage risks when using external tools to summarize content.
-                                        </p>
-                                    </div>
-
-                                    <!-- The Solution -->
-                                    <div class="bg-white/[0.02] border border-white/10 rounded-xl p-6">
-                                        <h3
-                                            class="text-[#22BFFD] font-bold text-sm uppercase tracking-wider mb-3 flex items-center gap-2">
-                                            <i data-lucide="lightbulb" class="w-4 h-4"></i>
-                                            The Solution
-                                        </h3>
-                                        <p class="text-gray-400 text-sm leading-relaxed">
-                                            A privacy-first ingestion engine that consolidates diverse formats into a
-                                            single
-                                            corporate standard.
-                                        </p>
-                                    </div>
-                                </div>
-
-                                <!-- The Edgy Win -->
-                                <div
-                                    class="bg-gradient-to-r from-[#22BFFD]/10 to-transparent border-l-4 border-[#22BFFD] p-6 rounded-r-xl">
-                                    <h3 class="text-white font-bold text-lg mb-2 flex items-center gap-2">
-                                        <i data-lucide="zap" class="w-5 h-5 text-[#22BFFD] fill-[#22BFFD]"></i>
-                                        The "Edgy" Win
-                                    </h3>
-                                    <p class="text-gray-300 leading-relaxed">
-                                        Validated ingestion pipelines that respect business privacy while streamlining
-                                        employee upskilling.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- CTA Section -->
-        <section class="py-20 bg-[#0D0D0D] relative overflow-hidden">
-            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#22BFFD]/5 to-transparent"></div>
-            <div class="relative max-w-4xl mx-auto px-6 text-center">
-                <h2 class="text-3xl md:text-5xl font-black text-white mb-6">
-                    Ready to Build at the Edge?
-                </h2>
-                <p class="text-gray-400 text-lg mb-8">
-                    Let's discuss how our expertise can solve your most complex data challenges.
-                </p>
-                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <a href="contact.html"
-                        class="w-full sm:w-auto px-8 py-4 bg-[#22BFFD] text-black font-black rounded-xl text-lg hover:shadow-[0_0_25px_rgba(34,191,253,0.4)] transition-all hover:-translate-y-1 block text-center">
-                        Architect Your Edge Strategy
-                    </a>
-                    <a href="index.html"
-                        class="w-full sm:w-auto px-8 py-4 bg-white/5 border border-white/10 text-white font-bold rounded-xl text-lg hover:bg-white/10 transition-all text-center">
-                        Back to Home
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="relative bg-black border-t border-white/10 overflow-hidden">
-        <!-- Background Gradient -->
-        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-[#22BFFD]/5 pointer-events-none"></div>
-
-        <div class="relative max-w-7xl mx-auto px-6 py-16">
-            <!-- Main Footer Content -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
-
-                <!-- Brand Column -->
-                <div class="lg:col-span-2">
-                    <div class="flex items-center gap-2 group mb-4">
-                        <div
-                            class="w-10 h-10 bg-[#22BFFD] rounded flex items-center justify-center rotate-3 group-hover:rotate-12 transition-transform">
-                            <i data-lucide="zap" class="text-black fill-black w-5 h-5"></i>
-                        </div>
-                        <span class="text-xl font-bold tracking-tighter text-white">EDGY SOLUTIONS</span>
-                    </div>
-                    <p class="text-gray-400 text-sm leading-relaxed mb-6 max-w-sm">
-                        Decentralized compute that lives where your data is born. Processing at the edge, delivering at
-                        the speed of thought.
-                    </p>
-                    <!-- Social Links -->
-                    <div class="flex gap-3">
-                        <a href="https://github.com/edgy-solutions" target="_blank" rel="noopener noreferrer"
-                            class="w-10 h-10 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center hover:bg-[#22BFFD]/10 hover:border-[#22BFFD]/50 transition-all group">
-                            <i data-lucide="github" class="w-4 h-4 text-gray-400 group-hover:text-[#22BFFD]"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Product Column -->
-                <div>
-                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Product</h4>
-                    <ul class="space-y-3">
-                        <li><a href="portfolio.html"
-                                class="text-gray-400 text-sm hover:text-[#22BFFD] transition-colors">Edge Nodes</a></li>
-                        <li><a href="portfolio.html"
-                                class="text-gray-400 text-sm hover:text-[#22BFFD] transition-colors">Features</a></li>
-                        <li><a href="portfolio.html"
-                                class="text-gray-400 text-sm hover:text-[#22BFFD] transition-colors">Portfolio</a></li>
-                    </ul>
-                </div>
-
-                <!-- Company Column -->
-                <div>
-                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Company</h4>
-                    <ul class="space-y-3">
-                        <li><a href="about.html"
-                                class="text-gray-400 text-sm hover:text-[#22BFFD] transition-colors">About Us</a></li>
-                        <li><a href="contact.html"
-                                class="text-gray-400 text-sm hover:text-[#22BFFD] transition-colors">Contact</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Bottom Bar -->
-            <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
-                <p class="text-gray-500 text-sm">
-                    &copy; 2025 Edgy Solutions. All rights reserved.
-                </p>
-                <div class="flex items-center gap-6 text-xs text-gray-500">
-                    <div class="flex items-center gap-2">
-                        <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
-                        <span>All Systems Operational</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- External JavaScript -->
-    <script src="js/main.js"></script>
+<section class="bay bay-more"><div class="bay-in">
+<h2 class="h3">Also open source</h2>
+<div class="also">
+<a href="https://github.com/edgy-solutions/provenance-telemetry"><b>provenance-telemetry</b><span>Records where an AI answer came from.</span></a>
+<a href="https://github.com/edgy-solutions/edgy-infra"><b>edgy-infra</b><span>A small Kubernetes cluster to run it on.</span></a>
+</div>
+</div></section>
+</main>
+<div class="cyan"><div class="wrap pad"><div class="stack">
+<h2 class="h2">Have a site that can't count on its network, or data that can't leave the building?</h2>
+<a class="solid" href="contact.html">Talk to us</a>
+</div></div></div>
+<footer class="dark"><div class="wrap foot small"><span>© 2026 Edgy Solutions</span><span class="row"><a class="link" href="mailto:contact@edgy-solutions.com">contact@edgy-solutions.com</a><a class="link" href="https://github.com/edgy-solutions">GitHub</a></span></div></footer>
+<script src="js/scenes.js"></script>
+<script src="js/scenes-openddil.js"></script>
+<script src="js/scenes-cortex.js"></script>
+<script src="js/scenes-tools.js"></script>
+<script src="js/scenes-arch.js"></script>
+<script src="js/main.js"></script>
 </body>
-
 </html>
