@@ -46,7 +46,7 @@
 <section class="bay bay-tr" id="cut-a-link"><div class="bay-in">
 <div class="bay-head">
 <h2 class="h2">Cut a link and the work goes on</h2>
-<p class="bay-say">Break the line anywhere. Events wait their turn, then arrive in order.</p>
+<p class="bay-say">Break the line anywhere. Events wait their turn, then go out in order.</p>
 </div>
 <div data-scene="tiers"><p>Events travel from three devices through a regional hub to headquarters, and wait when a link is cut.</p></div>
 </div></section>
@@ -63,11 +63,11 @@
 <h2 class="h2">How it works</h2>
 <div class="dives">
 <details class="dive"><summary>What DDIL means</summary><p>Denied, degraded, intermittent and limited: four ways a network lets you down at a remote site. OpenDDIL expects all four, so every device is offline-first.</p></details>
-<details class="dive"><summary>How an event gets home</summary><p>A device writes each event to its own SQLite outbox. A relay passes it to the regional hub, the hub passes it to headquarters, and headquarters applies it exactly once.</p></details>
+<details class="dive"><summary>How an event gets home</summary><p>A device writes each event to its own SQLite outbox. A relay passes it to the regional hub, and the hub passes it to headquarters. Each stop keeps an event until the next one confirms it, and sends it again if it hears nothing back.</p></details>
 <details class="dive"><summary>What you write</summary><p>Use the C# or Python kit on the device. Events are described once in Protobuf, so every system agrees on the format.</p><p><a href="https://github.com/edgy-solutions/openddil-edge-python">Python kit</a><br><a href="https://github.com/edgy-solutions/openddil-edge-dotnet">.NET kit</a><br><a href="https://github.com/edgy-solutions/openddil-contracts">Event formats</a></p></details>
-<details class="dive"><summary>What it runs on</summary><p>Redpanda, Restate, Postgres and ElectricSQL. The headquarters stack starts with Docker Compose. MIT license.</p><p><a href="https://github.com/edgy-solutions/openddil-stack">Headquarters stack</a><br><a href="https://github.com/edgy-solutions/openddil-regional-stack">Regional hub</a><br><a href="https://github.com/edgy-solutions/openddil-demo">Demo</a></p></details>
+<details class="dive"><summary>What it runs on</summary><p>A Kafka-compatible broker, Restate, Postgres and ElectricSQL. The headquarters stack starts with Docker Compose. MIT license.</p><p><a href="https://github.com/edgy-solutions/openddil-stack">Headquarters stack</a><br><a href="https://github.com/edgy-solutions/openddil-regional-stack">Regional hub</a><br><a href="https://github.com/edgy-solutions/openddil-demo">Demo</a></p></details>
 </div>
-<p class="fine">The vehicle, the nations and the numbers are invented.</p>
+<p class="fine">The 3D view is a concept. The vehicle, the nations and the numbers are invented.</p>
 </div></section>
 
 <section class="bay bay-more"><div class="bay-in">

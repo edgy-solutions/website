@@ -30,7 +30,8 @@
 .gc-item:hover { opacity: 1; border-color: #ffcf5a; }
 .gc-item.lit { opacity: 1; border-color: #ffcf5a; background: #37290c; color: #fff4d4; box-shadow: 0 0 34px -4px rgba(255, 207, 90, .5); }
 .gc-item[aria-pressed="true"] { background: #ffcf5a; color: #1a1202; }
-.gc-note { min-height: 64px; margin: 0; padding: 14px clamp(16px, 3vw, 36px) 24px; color: #fff4d4; font-size: clamp(19px, 2vw, 25px); font-weight: 600; text-align: center; }
+.gc-early { margin: 0; padding: 0 clamp(16px, 3vw, 36px) 22px; color: #e9d9ae; font-size: 16px; text-align: center; }
+.gc-note { min-height: 64px; margin: 0; padding: 14px clamp(16px, 3vw, 36px) 8px; color: #fff4d4; font-size: clamp(19px, 2vw, 25px); font-weight: 600; text-align: center; }
 
 /* Goat Yard Archive */
 .gy { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); border-color: rgba(233, 201, 140, .3); background: #1d140b; box-shadow: 0 30px 90px -30px rgba(233, 180, 90, .45); }

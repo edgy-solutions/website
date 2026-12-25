@@ -62,15 +62,16 @@
 
   /* ---- Golden Chain: the same verse, cited for opposite answers ---- */
   S.add('golden', function (el, ctx) {
-    var V = ['Mark 16:16', 'Acts 2:38', 'Acts 8:36–37', 'Matthew 28:19', 'Genesis 17:7', 'Matthew 3:6'], A = ['Believers and their infants', 'Infants', 'Professing believers only'];
+    var V = ['Mark 16:16', 'Acts 2:38', 'Acts 8:36–38', 'Matthew 28:19', 'Genesis 17:7', 'Matthew 3:6'], A = ['Believers and their infants', 'Infants', 'Professing believers only'];
     var W = [{ n: 'Westminster', y: 'Confession', v: [0, 1, 2, 3, 4], t: 0, r: [2] }, { n: 'Augsburg', y: 'Confession, 1530', v: [], t: 1, r: [2] }, { n: 'Augsburg', y: 'Apology, 1531', v: [3], t: 1, r: [2] }, { n: 'London Baptist', y: 'Confession, 1689', v: [0, 2], t: 2, r: [] }, { n: 'John Gill', y: 'Body of Divinity', v: [0, 1, 2, 5], t: 2, r: [0, 1] }];
     var auto = true, host = h('div.gc'), w = ctx.wires(host), note = h('p.gc-note', { role: 'status' });
     function col(cap, items) { return h('div.gc-col', {}, h('span.gc-cap', {}, cap), items); }
     function item(kind, i, kids) { return h('button.gc-item.' + kind, { type: 'button', 'aria-pressed': 'false', onclick: function () { auto = false; ctx.clear('auto'); pick(kind, i); } }, kids); }
     var ev = V.map(function (v, i) { return item('verse', i, v); }), ew = W.map(function (x, i) { return item('who', i, [h('b', {}, x.n), h('small', {}, x.y)]); }), ea = A.map(function (a, i) { return item('ans', i, a); });
     host.appendChild(col('Verse', ev)); host.appendChild(col('Who cites it', ew)); host.appendChild(col('What they conclude', ea));
-    el.appendChild(h('div.sc-frame.gold', {}, h('div.gc-head', {}, h('b', {}, 'Who may be baptized?'), h('span.gc-key.t', {}, 'teaches'), h('span.gc-key.r', {}, 'rejects')), host, note));
+    el.appendChild(h('div.sc-frame.gold', {}, h('div.gc-head', {}, h('b', {}, 'Who may be baptized?'), h('span.gc-key.t', {}, 'teaches'), h('span.gc-key.r', {}, 'rejects')), host, note, h('p.gc-early', {}, 'Early data. Most of these entries are proposed, not yet signed off.')));
     var L = []; W.forEach(function (x, i) { x.v.forEach(function (k) { L.push({ v: k, w: i, it: w.add(ev[k], ew[i]) }); }); L.push({ w: i, a: x.t, it: w.add(ew[i], ea[x.t]) }); x.r.forEach(function (k) { L.push({ w: i, a: k, no: true, it: w.add(ew[i], ea[k], { kind: 'refuse' }) }); }); }); w.layout();
+    function count(test, verb) { var n = W.filter(test).length; return n + ' ' + verb + (n === 1 ? (verb === 'teach' ? 'es' : 's') : '') + ' it.'; }
     function pick(kind, i) {
       var who = W.map(function (x, k) { return kind === 'verse' ? x.v.indexOf(i) >= 0 : kind === 'who' ? k === i : x.t === i || x.r.indexOf(i) >= 0; });
       var lit = { v: V.map(function (v, k) { return kind === 'verse' && k === i; }), a: A.map(function (v, k) { return kind === 'ans' && k === i; }) };
@@ -78,7 +79,7 @@
       [[ev, lit.v], [ew, who], [ea, lit.a]].forEach(function (z) { z[0].forEach(function (b, k) { b.classList.toggle('lit', !!z[1][k]); b.setAttribute('aria-pressed', 'false'); }); });
       (kind === 'verse' ? ev : kind === 'who' ? ew : ea)[i].setAttribute('aria-pressed', 'true');
       var ends = {}, n = 0; W.forEach(function (x, k) { if (who[k]) { n++; ends[x.t === 2 ? 'b' : 'i'] = 1; } });
-      note.textContent = kind === 'verse' ? (ends.b && ends.i ? V[i] + ' is cited on both sides.' : V[i] + (n > 1 ? ' is cited on one side only.' : ' is cited here by one writer.')) : kind === 'who' ? W[i].n + (W[i].v.length ? ' rests this on ' + W[i].v.length + ' of the verses shown.' : ' gives no verse for this in the article.') : W.filter(function (x) { return x.t === i; }).length + ' teach it. ' + W.filter(function (x) { return x.r.indexOf(i) >= 0; }).length + ' reject it by name.';
+      note.textContent = kind === 'verse' ? (ends.b && ends.i ? V[i] + ' is cited on both sides.' : V[i] + (n > 1 ? ' is cited on one side only.' : ' is cited here by one writer.')) : kind === 'who' ? W[i].n + (W[i].v.length ? ' rests this on ' + W[i].v.length + ' of the verses shown.' : ' gives no verse for this in the article.') : count(function (x) { return x.t === i; }, 'teach') + ' ' + count(function (x) { return x.r.indexOf(i) >= 0; }, 'reject');
     }
     pick('verse', 0); if (ctx.still) return;
     ctx.onSeen(function () { var seq = [['verse', 0], ['verse', 3], ['who', 4], ['ans', 2], ['verse', 1], ['who', 0]], n = 0; (function go() { if (!auto) return; pick(seq[n][0], seq[n][1]); n = (n + 1) % seq.length; ctx.after(3600, go, 'auto'); })(); });

@@ -48,8 +48,8 @@
     var pill = h('span.od-pill', {}, h('i.dot'), h('span', {}, 'UPLINK: LINK UP')), clock = h('span.od-clock', {}, S.clock());
     var badge = h('span.od-badge', {}, 'READY'), hours = h('strong.od-hours', {}, '240'), feed = h('ol.od-feed', { 'aria-hidden': 'true' }), meters = {}, say = h('p.sr', { role: 'status' });
     var toast = h('div.od-toast', { 'aria-hidden': 'true' });
-    var view = h('div.od-view', { role: 'img', 'aria-label': 'A turning wireframe of a tracked vehicle. Its engine, tracks and fuel change color as their readings change.' },
-      h('div.od-title', { 'aria-hidden': 'true' }, 'DIAGNOSTICS', h('small', {}, 'SAMPLE VEHICLE 01')), toast);
+    var view = h('div.od-view', { role: 'img', 'aria-label': 'A concept view: a turning wireframe of a tracked vehicle. Its engine, tracks and fuel change color as their readings change.' },
+      h('div.od-title', { 'aria-hidden': 'true' }, 'DIAGNOSTICS', h('small', {}, 'SAMPLE VEHICLE 01'), h('small', {}, 'CONCEPT VIEW')), toast);
     var charts = h('div.od-charts', { 'aria-hidden': 'true' }), buttons = {};
     [['engine', 'Overheat the engine'], ['track', 'Wear the track'], ['fuel', 'Drain the fuel']].forEach(function (b) {
       buttons[b[0]] = h('button.sc-btn', { type: 'button', 'aria-pressed': 'false', onclick: function () { state.auto = false; ctx.clear('auto'); fault(state.active === b[0] ? null : b[0], true); } }, b[1]);
